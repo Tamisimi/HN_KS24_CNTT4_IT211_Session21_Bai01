@@ -12,8 +12,12 @@ import java.util.Set;
 @Data
 @Builder
 public class JwtRes {
+    private String fullName;
     private String accessToken;
+
     @Builder.Default
     private final String type = "Bearer";
+
     private Set<String> roles;
+    private String refreshToken;
 }

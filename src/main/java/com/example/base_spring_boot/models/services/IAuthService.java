@@ -11,4 +11,6 @@ public interface IAuthService
 
     JwtRes login(LoginReq req);
 
+    JwtRes refreshToken(String refreshToken);
+
 }
